@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+  Biological       0.99      1.00      0.99       278
+        Fire       1.00      0.97      0.98       154
+       Flood       0.93      0.87      0.90       413
+   Hurricane       0.98      0.98      0.98       479
+Severe Storm       0.92      0.96      0.94       676
+
+    accuracy                           0.95      2000
+   macro avg       0.96      0.95      0.96      2000
+weighted avg       0.95      0.95      0.95      2000

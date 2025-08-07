@@ -1,0 +1,1399 @@
+{
+  "intents": [
+    {
+      "tag": "flood_response",
+      "patterns": [
+        "What should I do during a flood?",
+        "Flood warning issued, how do I stay safe?",
+        "Tips for staying safe in a flood?",
+        "Flood is coming, what actions should I take?",
+        "How to survive a flood?"
+      ],
+      "responses": [
+        "Move to higher ground immediately. Avoid walking or driving through floodwaters.",
+        "Turn off electricity and gas if instructed. Keep emergency supplies ready.",
+        "Stay tuned to local weather updates and follow evacuation orders promptly."
+      ]
+    },
+    {
+      "tag": "earthquake_safety",
+      "patterns": [
+        "How do I protect myself during an earthquake?",
+        "What to do when an earthquake happens?",
+        "Earthquake safety tips",
+        "Actions during an earthquake?",
+        "Earthquake is happening, how should I respond?"
+      ],
+      "responses": [
+        "Drop, Cover, and Hold On under sturdy furniture. Stay away from glass and windows.",
+        "If outside, move to an open area, away from buildings and power lines.",
+        "Prepare a disaster kit and secure heavy items in your home beforehand."
+      ]
+    },
+    {
+      "tag": "cyclone_preparation",
+      "patterns": [
+        "How to prepare for a cyclone?",
+        "Cyclone is approaching, what should I do?",
+        "Safety tips before a cyclone hits",
+        "What precautions for cyclone?",
+        "Cyclone warning response tips?"
+      ],
+      "responses": [
+        "Secure doors and windows. Evacuate if advised by local authorities.",
+        "Keep emergency kits, food, water, and batteries ready.",
+        "Avoid going outside and stay away from coastal or low-lying areas."
+      ]
+    },
+    {
+      "tag": "tsunami_alert",
+      "patterns": [
+        "What to do if there's a tsunami warning?",
+        "How to respond to a tsunami alert?",
+        "Tsunami safety tips?",
+        "Tsunami is coming, what should I do?",
+        "Evacuation during tsunami?"
+      ],
+      "responses": [
+        "Evacuate immediately to higher ground. Do not wait for official instructions.",
+        "Stay away from beaches and rivers. Move inland quickly.",
+        "Listen to radio updates and only return when authorities declare it safe."
+      ]
+    },
+    {
+      "tag": "drought_management",
+      "patterns": [
+        "How to manage drought conditions?",
+        "Tips for drought preparedness?",
+        "What to do during a drought?",
+        "Water-saving methods in drought?",
+        "Drought safety steps?"
+      ],
+      "responses": [
+        "Conserve water and avoid wastage. Store drinking water safely.",
+        "Use drought-resistant crops and optimize irrigation.",
+        "Avoid outdoor water use and prioritize essential consumption only."
+      ]
+    },
+    {
+      "tag": "landslide_response",
+      "patterns": [
+        "What to do during a landslide?",
+        "Landslide survival tips?",
+        "Landslide is happening, how to act?",
+        "Safety during landslide?",
+        "Evacuation during landslides?"
+      ],
+      "responses": [
+        "Move away from the path of the landslide and to higher ground.",
+        "Avoid river valleys and low-lying areas prone to mudflows.",
+        "Listen to local emergency alerts and follow evacuation instructions."
+      ]
+    },
+    {
+      "tag": "wildfire_response",
+      "patterns": [
+        "What to do during a wildfire?",
+        "How to protect from forest fires?",
+        "Evacuation steps in wildfire?",
+        "Wildfire safety tips?",
+        "Fire is spreading near me, what now?"
+      ],
+      "responses": [
+        "Evacuate immediately if told. Keep emergency kits ready.",
+        "Close all windows, doors, and vents to prevent smoke entry.",
+        "Wear masks and avoid breathing in smoke. Stay indoors if safe."
+      ]
+    },
+    {
+      "tag": "heatwave_safety",
+      "patterns": [
+        "How to stay safe in a heatwave?",
+        "Tips for extreme heat conditions?",
+        "What precautions in heatwave?",
+        "Heatwave warning, what to do?",
+        "Survival in hot weather?"
+      ],
+      "responses": [
+        "Stay indoors during peak heat hours. Drink plenty of water.",
+        "Avoid strenuous activity and wear lightweight clothing.",
+        "Use fans or cool damp cloths to lower body temperature."
+      ]
+    },
+    {
+      "tag": "cold_wave_response",
+      "patterns": [
+        "How to survive a cold wave?",
+        "Cold wave tips?",
+        "What to do during extreme cold?",
+        "Freezing weather safety?",
+        "Cold warning response?"
+      ],
+      "responses": [
+        "Wear layered clothing and keep your house insulated.",
+        "Stay indoors and avoid unnecessary exposure to the cold.",
+        "Keep emergency heating sources ready and avoid using generators indoors."
+      ]
+    },
+    {
+      "tag": "storm_preparation",
+      "patterns": [
+        "How to prepare for a storm?",
+        "Storm safety measures?",
+        "Storm is approaching, what should I do?",
+        "Thunderstorm precautions?",
+        "Storm warning issued, what next?"
+      ],
+      "responses": [
+        "Secure outdoor objects and stay away from windows.",
+        "Charge mobile devices and keep emergency lights and radios ready.",
+        "Avoid traveling and stay indoors until the storm passes."
+      ]
+    },
+    {
+      "tag": "emergency_kit_essentials",
+      "patterns": [
+        "What should be in an emergency kit?",
+        "Disaster emergency supplies?",
+        "What to pack for disasters?",
+        "Essential items for emergency preparedness?",
+        "Emergency kit checklist?"
+      ],
+      "responses": [
+        "Include water, non-perishable food, flashlight, batteries, radio, first aid kit, and personal documents.",
+        "Also carry extra clothes, power bank, and necessary medications.",
+        "Keep it accessible and check expiration dates regularly."
+      ]
+    },
+    {
+      "tag": "disaster_hotline_info",
+      "patterns": [
+        "Who do I contact during a disaster?",
+        "Disaster helpline numbers?",
+        "Emergency contact during flood?",
+        "Whom to call during earthquake?",
+        "How to reach authorities in disaster?"
+      ],
+      "responses": [
+        "Call 108 or 112 for emergency services in India.",
+        "Reach out to your local disaster management office or state control room.",
+        "Keep a list of emergency numbers ready at all times."
+      ]
+    },
+    {
+      "tag": "pandemic_precautions",
+      "patterns": [
+        "How to stay safe during a pandemic?",
+        "Precautions for viral outbreak?",
+        "What to do in a disease outbreak?",
+        "COVID-19 safety tips?",
+        "How to protect during a health emergency?"
+      ],
+      "responses": [
+        "Maintain hygiene, wear masks, and practice social distancing.",
+        "Follow health advisories and get vaccinated.",
+        "Avoid crowded places and monitor symptoms regularly."
+      ]
+    },
+    {
+      "tag": "fire_safety_home",
+      "patterns": [
+        "How to prevent fire at home?",
+        "Home fire safety tips?",
+        "What to do during a house fire?",
+        "Fire outbreak at home, what to do?",
+        "Precautions against fire hazards?"
+      ],
+      "responses": [
+        "Install smoke alarms and check them regularly.",
+        "Keep fire extinguishers accessible and avoid overloading circuits.",
+        "Have an escape plan and exit routes mapped out."
+      ]
+    },
+    {
+      "tag": "post_disaster_cleanup",
+      "patterns": [
+        "What to do after a natural disaster?",
+        "How to clean up after a flood?",
+        "Post-earthquake safety measures?",
+        "Cleaning after a cyclone?",
+        "Steps after a disaster?"
+      ],
+      "responses": [
+        "Avoid downed wires and structural damage areas.",
+        "Wear protective gear while cleaning. Disinfect affected areas thoroughly.",
+        "Take photos for insurance and report any damage to local authorities."
+      ]
+    },
+    {
+      "tag": "rescue_operations_info",
+      "patterns": [
+        "How are rescue operations conducted?",
+        "What happens during disaster rescue?",
+        "Rescue team roles in disasters?",
+        "Who conducts disaster rescue?",
+        "How are people rescued in floods?"
+      ],
+      "responses": [
+        "Rescue operations are conducted by NDRF, SDRF, and local authorities.",
+        "They prioritize evacuation, medical aid, and search operations.",
+        "Helicopters, boats, and emergency shelters are used during operations."
+      ]
+    },
+    {
+      "tag": "school_disaster_safety",
+      "patterns": [
+        "How to ensure safety in schools during disasters?",
+        "Disaster safety plan for schools?",
+        "School preparedness for emergencies?",
+        "Steps schools should take for disasters?",
+        "Evacuation drills in schools?"
+      ],
+      "responses": [
+        "Schools must conduct regular drills and have clear evacuation routes.",
+        "First aid kits and teacher training are essential.",
+        "Emergency contact details of all students should be maintained."
+      ]
+    },
+    {
+      "tag": "disabled_disaster_support",
+      "patterns": [
+        "How can disabled people be helped during disasters?",
+        "Support for differently-abled during emergencies?",
+        "Disaster safety tips for disabled individuals?",
+        "How to assist disabled in evacuation?",
+        "Are there disaster plans for disabled people?"
+      ],
+      "responses": [
+        "Special disaster plans should include accessible transport and communication.",
+        "Caregivers should be trained and emergency kits customized for specific needs.",
+        "Community volunteers can play a vital role in assisting them safely."
+      ]
+    },
+    {
+      "tag": "pet_disaster_plan",
+      "patterns": [
+        "How to protect pets during disasters?",
+        "What to do with pets in emergencies?",
+        "Pet evacuation tips?",
+        "Disaster plan for animals?",
+        "Can I take my pets to shelters?"
+      ],
+      "responses": [
+        "Keep pet food, leash, and vaccination documents in your emergency kit.",
+        "Check if local shelters accept pets or make prior arrangements.",
+        "Don't leave pets behind. Use carriers for safe evacuation."
+      ]
+    },
+    {
+      "tag": "early_warning_systems",
+      "patterns": [
+        "What are early warning systems?",
+        "How do disaster warnings work?",
+        "How are people alerted before a disaster?",
+        "How does early disaster alerting help?",
+        "What is the role of warning systems in disaster management?"
+      ],
+      "responses": [
+        "Early warning systems use sensors and data to detect and alert before disasters.",
+        "They help reduce response time and save lives.",
+        "SMS alerts, sirens, and weather broadcasts are common alert methods."
+      ]
+    },
+    {
+      "tag": "flash_flood_warning",
+      "patterns": [
+        "What is a flash flood?",
+        "How do I prepare for a flash flood?",
+        "Flash flood alert, what to do?",
+        "Flash flood emergency response?",
+        "Immediate action for flash floods?"
+      ],
+      "responses": [
+        "Flash floods occur suddenly. Move to higher ground immediately and avoid low-lying areas.",
+        "Stay updated through alerts and avoid crossing flowing water.",
+        "Prepare an emergency kit and leave early if evacuation is recommended."
+      ]
+    },
+    {
+      "tag": "avalanche_response",
+      "patterns": [
+        "What to do during an avalanche?",
+        "How to survive an avalanche?",
+        "Safety tips for avalanches?",
+        "Caught in an avalanche, what should I do?",
+        "Mountain avalanche response?"
+      ],
+      "responses": [
+        "Move sideways to escape the path and drop gear that slows you down.",
+        "If buried, create an air pocket and try to move upward.",
+        "Avalanche beacons and probes can assist rescue teams in finding you."
+      ]
+    },
+    {
+      "tag": "chemical_spill_disaster",
+      "patterns": [
+        "What to do during a chemical spill?",
+        "Chemical hazard safety?",
+        "How to respond to toxic gas leaks?",
+        "Chemical spill disaster response?",
+        "Evacuation during hazardous material leak?"
+      ],
+      "responses": [
+        "Stay upwind and avoid inhaling fumes. Evacuate if advised.",
+        "Use a wet cloth over your nose and mouth, and avoid touching contaminated surfaces.",
+        "Report spills to authorities immediately and follow their instructions."
+      ]
+    },
+    {
+      "tag": "dam_failure",
+      "patterns": [
+        "What to do if a dam fails?",
+        "Dam breach warning response?",
+        "Evacuation steps for dam break?",
+        "Flooding from dam failure, what to do?",
+        "Signs of dam failure?"
+      ],
+      "responses": [
+        "Move to higher ground immediately. Dam failures can cause sudden flooding.",
+        "Listen to emergency alerts and do not return until authorities declare it safe.",
+        "Know evacuation routes if you live downstream of a dam."
+      ]
+    },
+    {
+      "tag": "urban_fire_disaster",
+      "patterns": [
+        "What to do during a city-wide fire?",
+        "Urban fire safety tips?",
+        "City fire emergency response?",
+        "Evacuation for large fire outbreak?",
+        "Fire disaster in buildings?"
+      ],
+      "responses": [
+        "Stay low to avoid smoke inhalation and use wet cloths for breathing.",
+        "Evacuate using stairs, not elevators. Alert emergency services immediately.",
+        "Secure critical documents and leave if you’re in the evacuation zone."
+      ]
+    },
+    {
+      "tag": "sinkhole_emergency",
+      "patterns": [
+        "What to do if a sinkhole appears?",
+        "Sinkhole emergency steps?",
+        "How dangerous are sinkholes?",
+        "Signs before a sinkhole occurs?",
+        "Response to sinkhole disasters?"
+      ],
+      "responses": [
+        "Evacuate the area immediately. Avoid the edges of the sinkhole.",
+        "Report to local authorities and avoid driving over the affected area.",
+        "Do not attempt to fill the hole yourself. Let experts assess the damage."
+      ]
+    },
+    {
+      "tag": "volcanic_eruption_response",
+      "patterns": [
+        "What to do during a volcanic eruption?",
+        "Volcano safety tips?",
+        "How to prepare for a volcano eruption?",
+        "Lava flow emergency response?",
+        "Eruption warning response?"
+      ],
+      "responses": [
+        "Evacuate immediately if you're near the volcano. Avoid river valleys and low areas.",
+        "Wear masks to protect from ash inhalation. Stay indoors if advised.",
+        "Keep windows and doors shut to prevent ash from entering your home."
+      ]
+    },
+    {
+      "tag": "blizzard_survival",
+      "patterns": [
+        "How to stay safe in a blizzard?",
+        "Blizzard warning actions?",
+        "What should I do during heavy snowstorm?",
+        "Surviving a snow blizzard?",
+        "Emergency tips for blizzards?"
+      ],
+      "responses": [
+        "Stay indoors and stock food, water, and heating supplies.",
+        "Avoid travel. If caught outside, seek shelter and stay dry.",
+        "Keep pipes insulated and prevent carbon monoxide exposure."
+      ]
+    },
+    {
+      "tag": "disaster_psychological_support",
+      "patterns": [
+        "How to deal with trauma after a disaster?",
+        "Psychological help after flood?",
+        "Mental health support for disaster victims?",
+        "How to handle stress after disasters?",
+        "Where to get counseling after emergencies?"
+      ],
+      "responses": [
+        "Talk to trained counselors and join support groups.",
+        "Seek help from NGOs or local health centers offering mental health services.",
+        "Stay connected with family and engage in calming activities."
+      ]
+    },
+    {
+      "tag": "emergency_shelter_locations",
+      "patterns": [
+        "Where can I find emergency shelters?",
+        "Shelters during flood?",
+        "Relief camps during cyclone?",
+        "How to locate nearest shelter?",
+        "Government shelters for evacuees?"
+      ],
+      "responses": [
+        "Check local disaster management websites or contact helplines.",
+        "Listen to radio or TV announcements for updated shelter locations.",
+        "Use mobile apps or SMS alerts for shelter info during disasters."
+      ]
+    },
+    {
+      "tag": "gas_leak_response",
+      "patterns": [
+        "What to do during a gas leak?",
+        "Gas cylinder leak emergency?",
+        "Gas smell in home, what now?",
+        "Explosion risk from gas leak?",
+        "How to act in gas leak situations?"
+      ],
+      "responses": [
+        "Turn off the gas supply and avoid switching on any electrical devices.",
+        "Open windows and exit the premises immediately.",
+        "Call emergency gas services and stay at a safe distance."
+      ]
+    },
+    {
+      "tag": "lightning_strike_safety",
+      "patterns": [
+        "How to stay safe during lightning?",
+        "Thunderstorm and lightning safety tips?",
+        "What not to do during lightning?",
+        "Can I use mobile during lightning?",
+        "Shelter safety during thunderstorms?"
+      ],
+      "responses": [
+        "Stay indoors and away from metal objects and electrical appliances.",
+        "Do not use mobile phones while charging during lightning.",
+        "Avoid trees, water bodies, and open fields during storms."
+      ]
+    },
+    {
+      "tag": "mudslide_response",
+      "patterns": [
+        "How to survive a mudslide?",
+        "Mudslide warning response?",
+        "Evacuation for mudslide prone areas?",
+        "Signs of mudslide coming?",
+        "Mudslide safety tips?"
+      ],
+      "responses": [
+        "Evacuate immediately if signs of landslide appear (like cracks or rumbling sounds).",
+        "Do not walk through flowing mud. Move to stable, higher ground.",
+        "Keep emergency communication tools with you."
+      ]
+    },
+    {
+      "tag": "post_disaster_insurance",
+      "patterns": [
+        "How to claim insurance after disaster?",
+        "Insurance process for flood damage?",
+        "Documents needed for disaster insurance?",
+        "Is natural disaster covered by insurance?",
+        "Steps for claiming relief funds?"
+      ],
+      "responses": [
+        "Contact your insurance provider immediately and document all damages.",
+        "Photographs, FIR copies, and repair bills may be required.",
+        "Government relief may also be available through disaster management authorities."
+      ]
+    },
+    {
+      "tag": "rescue_pets_emergency",
+      "patterns": [
+        "How to rescue pets during disaster?",
+        "Animal rescue in floods?",
+        "Pet evacuation protocol?",
+        "Pet shelter during cyclone?",
+        "Where to keep pets safe?"
+      ],
+      "responses": [
+        "Use pet carriers and ensure they have ID tags and vaccination records.",
+        "Take pets along during evacuation. Do not leave them behind.",
+        "Some shelters accept pets. Call local animal rescue for help."
+      ]
+    },
+    {
+      "tag": "earthquake_aftermath",
+      "patterns": [
+        "What to do after an earthquake?",
+        "Is it safe after earthquake?",
+        "Post-earthquake safety steps?",
+        "Checking damage after earthquake?",
+        "How to deal with aftershocks?"
+      ],
+      "responses": [
+        "Check yourself and others for injuries. Use first aid if needed.",
+        "Be prepared for aftershocks and stay away from damaged buildings.",
+        "Turn off gas and electricity if damaged. Follow official advisories."
+      ]
+    },
+    {
+      "tag": "storm_surge_alert",
+      "patterns": [
+        "What is a storm surge?",
+        "Storm surge danger signs?",
+        "What to do during storm surge?",
+        "How to survive storm surges?",
+        "Storm surge warning response?"
+      ],
+      "responses": [
+        "Storm surges bring sudden coastal flooding. Evacuate immediately.",
+        "Stay away from beaches and low-lying coastlines.",
+        "Listen to warnings and move to higher ground promptly."
+      ]
+    },
+    {
+      "tag": "disaster_rehabilitation",
+      "patterns": [
+        "What is disaster rehabilitation?",
+        "How do people recover after disaster?",
+        "What happens after rescue phase?",
+        "Steps in disaster recovery?",
+        "How to rebuild after disaster?"
+      ],
+      "responses": [
+        "Rehabilitation involves restoring housing, health, and infrastructure.",
+        "NGOs and government bodies assist with rebuilding and relief distribution.",
+        "Community support, funding, and counseling are part of recovery."
+      ]
+    },
+    {
+      "tag": "disaster_reporting_app",
+      "patterns": [
+        "How to report disaster using an app?",
+        "Best apps for reporting disasters?",
+        "Disaster alert apps?",
+        "How to notify authorities in disaster?",
+        "Disaster tracking mobile apps?"
+      ],
+      "responses": [
+        "Use government apps like NDMA or mobile alerts from weather services.",
+        "Apps like InciWeb, MyRadar, and Google Crisis Maps provide alerts.",
+        "Report damages via SMS helplines or app-based incident forms."
+      ]
+    },
+    {
+      "tag": "emergency_food_storage",
+      "patterns": [
+        "What food to store for emergencies?",
+        "How to stock food before disaster?",
+        "Best non-perishable food items?",
+        "Emergency ration preparation?",
+        "How long can food last in storage?"
+      ],
+      "responses": [
+        "Store canned food, dry fruits, energy bars, rice, and pulses.",
+        "Rotate stored food every 6 months and keep it sealed and dry.",
+        "Keep a 3-7 day food supply ready for each family member."
+      ]
+    },
+    {
+      "tag": "tornado_safety",
+      "patterns": [
+        "What to do during a tornado?",
+        "Tornado safety tips?",
+        "How to stay safe in a tornado?",
+        "Tornado warning, what now?",
+        "When a tornado approaches, what should I do?"
+      ],
+      "responses": [
+        "Go to a basement or interior room on the lowest floor, away from windows.",
+        "Cover yourself with a mattress or heavy blankets to protect from debris.",
+        "Keep a battery-powered radio handy for updates and wait until the all-clear."
+      ]
+    },
+    {
+      "tag": "hailstorm_response",
+      "patterns": [
+        "What to do in a hailstorm?",
+        "Hailstorm safety tips?",
+        "How to protect property from hail?",
+        "Hail is falling, what actions should I take?",
+        "Is it safe to drive during hail?"
+      ],
+      "responses": [
+        "Stay indoors, away from windows and glass doors.",
+        "Move vehicles into a garage or under sturdy cover.",
+        "Use helmets or thick blankets if caught outside to protect from hailstones."
+      ]
+    },
+    {
+      "tag": "sandstorm_safety",
+      "patterns": [
+        "How to stay safe in a sandstorm?",
+        "Sandstorm precautions?",
+        "Sandstorm warning response?",
+        "What to do during a dust storm?",
+        "Sandstorm is coming, how do I prepare?"
+      ],
+      "responses": [
+        "Stay indoors, close all windows and doors, and seal gaps with damp cloths.",
+        "Wear goggles and a mask if you must go outside to protect eyes and lungs.",
+        "Keep pets inside and avoid driving until the storm passes."
+      ]
+    },
+    {
+      "tag": "seismic_retrofitting",
+      "patterns": [
+        "What is seismic retrofitting?",
+        "How to earthquake-proof a building?",
+        "Building reinforcement against quakes?",
+        "Retrofit home for earthquakes?",
+        "Structural upgrades for seismic safety?"
+      ],
+      "responses": [
+        "Seismic retrofitting strengthens foundations, walls, and roofs to resist quakes.",
+        "Techniques include bolting sill plates, adding shear walls, and foundation anchors.",
+        "Consult a structural engineer for a retrofit plan tailored to your building."
+      ]
+    },
+    {
+      "tag": "coastal_erosion_mitigation",
+      "patterns": [
+        "How to prevent coastal erosion?",
+        "Beach erosion control methods?",
+        "Protecting shoreline from waves?",
+        "What stops coastal erosion?",
+        "How to stabilize dunes?"
+      ],
+      "responses": [
+        "Plant native vegetation to hold sand and soil in place.",
+        "Build dunes, gabions, or breakwaters to absorb wave energy.",
+        "Implement managed retreat in high-risk areas and avoid construction near cliffs."
+      ]
+    },
+    {
+      "tag": "glacier_lake_outburst",
+      "patterns": [
+        "What is a glacial lake outburst?",
+        "How to prepare for ice-dam breach?",
+        "Glacier lake flood warning?",
+        "Outburst flood safety tips?",
+        "What to do if a glacier lake bursts?"
+      ],
+      "responses": [
+        "Move to higher ground immediately when upstream water levels rise suddenly.",
+        "Monitor upstream lakes via local authorities and early warning systems.",
+        "Have an evacuation plan for communities below glacial lakes."
+      ]
+    },
+    {
+      "tag": "volcanic_ash_fall",
+      "patterns": [
+        "How to protect from volcanic ash?",
+        "Ash fall safety tips?",
+        "What to do during ash fall?",
+        "Volcano ash in air, what precautions?",
+        "When ash is falling, how should I respond?"
+      ],
+      "responses": [
+        "Stay indoors with windows and doors closed; seal gaps if possible.",
+        "Wear a damp cloth or mask over your nose and mouth to filter ash particles.",
+        "Clean roofs regularly to prevent heavy ash buildup and potential collapse."
+      ]
+    },
+    {
+      "tag": "radiation_emergency",
+      "patterns": [
+        "What to do during a radiation leak?",
+        "Radioactive exposure safety?",
+        "Nuclear plant accident response?",
+        "How to protect from radiation?",
+        "Radiation emergency procedures?"
+      ],
+      "responses": [
+        "Shelter in a sealed building, ideally in a basement or central room.",
+        "Turn off ventilation to avoid contaminated air entering.",
+        "Follow official instructions on evacuation or shelter-in-place protocols."
+      ]
+    },
+    {
+      "tag": "nuclear_accident_response",
+      "patterns": [
+        "How to respond to a nuclear accident?",
+        "What to do if nuclear plant leaks?",
+        "Radiation disaster safety?",
+        "Nuclear meltdown response?",
+        "Emergency plan for nuclear incident?"
+      ],
+      "responses": [
+        "Evacuate downwind if ordered; follow designated evacuation routes.",
+        "Use potassium iodide tablets only when recommended by authorities.",
+        "Listen to emergency broadcasts for decontamination and shelter instructions."
+      ]
+    },
+    {
+      "tag": "oil_spill_response",
+      "patterns": [
+        "What to do during an oil spill?",
+        "Oil spill cleanup tips?",
+        "Protecting wildlife after oil spill?",
+        "Coastal oil spill emergency?",
+        "How to contain an oil spill?"
+      ],
+      "responses": [
+        "Stay upwind of the spill and avoid contact with oil or contaminated water.",
+        "Report spills to environmental authorities immediately.",
+        "Use booms and absorbents to contain oil; trained teams handle wildlife rescue."
+      ]
+    },
+    {
+      "tag": "epidemic_preparedness",
+      "patterns": [
+        "How to prepare for an epidemic?",
+        "Epidemic safety measures?",
+        "Disease outbreak readiness?",
+        "What to stock for epidemic?",
+        "Epidemic response tips?"
+      ],
+      "responses": [
+        "Maintain hygiene supplies, masks, and fever-reducing medications.",
+        "Have a family communication plan and isolation space.",
+        "Follow public health advisories on vaccination and social distancing."
+      ]
+    },
+    {
+      "tag": "insect_outbreak_control",
+      "patterns": [
+        "How to handle locust swarms?",
+        "Control for mosquito outbreak?",
+        "Insect plague safety?",
+        "What to do during massive insect infestation?",
+        "Pest outbreak emergency tips?"
+      ],
+      "responses": [
+        "Coordinate with agricultural or health authorities for pesticide application.",
+        "Use bed nets and repellents to protect against bites.",
+        "Remove standing water and maintain cleanliness to reduce breeding sites."
+      ]
+    },
+    {
+      "tag": "drought_early_signs",
+      "patterns": [
+        "What are early signs of drought?",
+        "How to detect drought approaching?",
+        "Drought warning indicators?",
+        "Signs soil drying out fast?",
+        "How to know a drought is starting?"
+      ],
+      "responses": [
+        "Monitor rainfall patterns and soil moisture levels regularly.",
+        "Watch for wilting crops, drying wells, and reduced stream flow.",
+        "Use drought-monitoring tools and local advisories for early alerts."
+      ]
+    },
+    {
+      "tag": "monsoon_preparation",
+      "patterns": [
+        "How to prepare for monsoon season?",
+        "Monsoon safety tips?",
+        "What to do before heavy rains?",
+        "Monsoon readiness checklist?",
+        "Precautions for monsoon flooding?"
+      ],
+      "responses": [
+        "Clear drains and gutters to prevent waterlogging.",
+        "Secure loose outdoor items and check roof for leaks.",
+        "Have sandbags ready and an evacuation plan for low-lying areas."
+      ]
+    },
+    {
+      "tag": "power_outage_response",
+      "patterns": [
+        "What to do during a blackout?",
+        "How to stay safe in power outage?",
+        "Emergency lighting tips?",
+        "Power cut action plan?",
+        "No electricity safety?"
+      ],
+      "responses": [
+        "Keep flashlights and extra batteries within reach.",
+        "Unplug sensitive electronics to avoid surge damage when power returns.",
+        "Use generators outdoors and keep them well-ventilated."
+      ]
+    },
+    {
+      "tag": "landslide_prevention",
+      "patterns": [
+        "How to prevent landslides?",
+        "Slope stabilization methods?",
+        "Protecting hillside from slides?",
+        "Land erosion control tips?",
+        "Preventing mudslides?"
+      ],
+      "responses": [
+        "Plant deep-rooted vegetation on slopes to hold soil.",
+        "Build retaining walls and proper drainage channels.",
+        "Avoid deforestation and uncontrolled excavation on hillsides."
+      ]
+    },
+    {
+      "tag": "communications_outage_response",
+      "patterns": [
+        "What to do if phone lines go down?",
+        "Internet blackout safety?",
+        "Emergency communication backup?",
+        "How to stay informed without cell service?",
+        "Offline alert methods?"
+      ],
+      "responses": [
+        "Keep a battery-powered radio for official broadcasts.",
+        "Establish a family meetup plan at a predetermined location.",
+        "Use two-way radios or satellite phones if available."
+      ]
+    },
+    {
+      "tag": "building_collapse_response",
+      "patterns": [
+        "What to do if a building collapses?",
+        "How to survive building collapse?",
+        "Emergency during structural failure?",
+        "Building collapse safety tips?",
+        "Trapped under rubble, what now?"
+      ],
+      "responses": [
+        "Cover your head and neck, stay near a support column if escape isn’t possible.",
+        "Tap or shout to signal rescuers; avoid kicking up dust by yelling.",
+        "If safe, evacuate immediately and assist others if you can."
+      ]
+    },
+    {
+      "tag": "debris_flow_response",
+      "patterns": [
+        "What is debris flow?",
+        "Debris flow safety tips?",
+        "How to respond to mud and rock flow?",
+        "Flash debris flood response?",
+        "Debris avalanche safety?"
+      ],
+      "responses": [
+        "Move to higher ground away from valleys and stream channels.",
+        "Avoid attempting to cross flowing debris under any circumstances.",
+        "Heed local warnings and don’t return until the all-clear."
+      ]
+    },
+    {
+      "tag": "industrial_accident_response",
+      "patterns": [
+        "What to do during chemical plant accident?",
+        "Industrial disaster safety?",
+        "Factory leak emergency?",
+        "Toxic release response?",
+        "How to react to industrial spill?"
+      ],
+      "responses": [
+        "Evacuate the area following marked escape routes.",
+        "Avoid breathing fumes and cover nose/mouth with cloth.",
+        "Report to authorities and await decontamination instructions."
+      ]
+    },
+    {
+      "tag": "train_derailment_response",
+      "patterns": [
+        "What to do if train derails?",
+        "Rail accident safety tips?",
+        "Derailment emergency response?",
+        "How to evacuate a derailed train?",
+        "Train crash first steps?"
+      ],
+      "responses": [
+        "Stay calm, follow crew instructions, and move to a safe distance.",
+        "Avoid downed power lines and leaking fluids.",
+        "Assist others only if it’s safe and report injuries to rescuers."
+      ]
+    },
+    {
+      "tag": "evacuation_procedures",
+      "patterns": [
+        "How to evacuate safely?",
+        "Emergency exit plan tips?",
+        "Evacuation best practices?",
+        "What is the correct way to evacuate?",
+        "Evacuation route planning?"
+      ],
+      "responses": [
+        "Know multiple exit routes and keep them unobstructed.",
+        "Travel light with essentials and stick to official routes.",
+        "Assist vulnerable individuals and never re-enter unsafe buildings."
+      ]
+    },
+    {
+      "tag": "search_and_rescue_guidelines",
+      "patterns": [
+        "How do search teams operate?",
+        "Search and rescue safety tips?",
+        "I want to help with rescue, what should I know?",
+        "Search team procedures?",
+        "Rescue mission guidelines?"
+      ],
+      "responses": [
+        "Coordinate with official teams and avoid untrained area entry.",
+        "Use radios to communicate and mark searched zones clearly.",
+        "Follow safety briefings and don’t disturb evidence or hazards."
+      ]
+    },
+    {
+      "tag": "emergency_water_safety",
+      "patterns": [
+        "How to ensure safe drinking water after flood?",
+        "Water contamination response?",
+        "Boiling water guidelines post-disaster?",
+        "Safe water storage tips?",
+        "Water purification after emergency?"
+      ],
+      "responses": [
+        "Boil water for at least one minute or use water purification tablets.",
+        "Store water in clean, airtight containers.",
+        "Avoid drinking from suspicious sources until tested safe."
+      ]
+    },
+    {
+      "tag": "traffic_disruption_management",
+      "patterns": [
+        "Roads blocked after disaster, what do I do?",
+        "Alternate route planning during floods?",
+        "Traffic chaos management?",
+        "How to navigate blocked roads?",
+        "Emergency road closure response?"
+      ],
+      "responses": [
+        "Listen to traffic advisories on radio or navigation apps.",
+        "Avoid flooded or debris-filled roads and follow detours.",
+        "Allow extra travel time and heed emergency service instructions."
+      ]
+    },
+    {
+      "tag": "crisis_communication_strategies",
+      "patterns": [
+        "How to communicate during disasters?",
+        "Crisis messaging tips?",
+        "Informing family and community?",
+        "Emergency announcement best practices?",
+        "Keeping people informed in disaster?"
+      ],
+      "responses": [
+        "Use multiple channels: SMS, radio, social media, and loudspeakers.",
+        "Keep messages clear, concise, and provide actionable steps.",
+        "Update regularly and correct misinformation promptly."
+      ]
+    },
+    {
+      "tag": "disaster_volunteer_guidelines",
+      "patterns": [
+        "How can I volunteer in disaster relief?",
+        "Volunteer safety tips?",
+        "Disaster volunteer best practices?",
+        "What volunteers should know?",
+        "Guidelines for relief workers?"
+      ],
+      "responses": [
+        "Register with official agencies and attend safety training.",
+        "Wear protective gear and follow assigned roles strictly.",
+        "Never operate heavy equipment without qualification."
+      ]
+    },
+    {
+      "tag": "temporary_shelter_setup",
+      "patterns": [
+        "How to set up a temporary shelter?",
+        "Emergency camp construction tips?",
+        "Shelter setup guidelines?",
+        "Building relief tents?",
+        "Organizing shelter spaces?"
+      ],
+      "responses": [
+        "Choose high, dry ground away from hazards.",
+        "Arrange tents with proper spacing for ventilation.",
+        "Provide separate areas for cooking, sleeping, and sanitation."
+      ]
+    },
+    {
+      "tag": "school_reunification_plans",
+      "patterns": [
+        "How to reunite families after a disaster?",
+        "School child reunification guidelines?",
+        "Family tracking in emergencies?",
+        "Reunification center setup?",
+        "Child locator procedures?"
+      ],
+      "responses": [
+        "Create a pre-established registry with contact and medical info.",
+        "Designate a safe reunion point with clear signage.",
+        "Use wristbands or tags and maintain a check-in/check-out log."
+      ]
+    },
+    {
+      "tag": "flood_barrier_installation",
+      "patterns": [
+        "How to install flood barriers?",
+        "Sandbag wall building tips?",
+        "Temporary flood defense methods?",
+        "Barrier placement for floods?",
+        "How to build a water barrier?"
+      ],
+      "responses": [
+        "Stack sandbags in a staggered pattern and tuck ends together.",
+        "Use water-filled PVC barriers for quick deployment.",
+        "Ensure barriers extend above expected water levels and secure ends."
+      ]
+    },
+    {
+      "tag": "power_outage_response",
+      "patterns": [
+        "What should I do during a power outage?",
+        "How to stay safe without electricity?",
+        "Power cut during disaster?",
+        "Tips for blackout safety?",
+        "How to manage without power?"
+      ],
+      "responses": [
+        "Use flashlights, not candles. Unplug electronics to avoid damage.",
+        "Preserve phone battery and avoid opening the fridge frequently.",
+        "Listen to battery-powered radios for updates and stay indoors."
+      ]
+    },
+    {
+      "tag": "temporary_sanitation",
+      "patterns": [
+        "How to manage sanitation after disaster?",
+        "Toilet solutions after flood?",
+        "What to do when there's no bathroom?",
+        "Disaster hygiene practices?",
+        "Safe disposal of waste in emergencies?"
+      ],
+      "responses": [
+        "Use temporary latrines or dig a pit at least 50m from water sources.",
+        "Boil water before use and disinfect surfaces regularly.",
+        "Use gloves, sanitizers, and keep children away from contaminated areas."
+      ]
+    },
+    {
+      "tag": "temporary_shelter_construction",
+      "patterns": [
+        "How to build a temporary shelter?",
+        "Emergency shelter setup guide?",
+        "What materials needed for shelter?",
+        "Constructing makeshift tents?",
+        "Can I build shelter from debris?"
+      ],
+      "responses": [
+        "Use tarpaulins, bamboo, and ropes to create a waterproof shelter.",
+        "Ensure proper ventilation and avoid low-lying flood-prone spots.",
+        "Coordinate with relief agencies for shelter kits if needed."
+      ]
+    },
+    {
+      "tag": "water_purification_methods",
+      "patterns": [
+        "How to purify water during disasters?",
+        "Is it safe to drink flood water?",
+        "Emergency water filtration tips?",
+        "Methods to disinfect water?",
+        "Boiling water for safety?"
+      ],
+      "responses": [
+        "Boil water for 10 minutes to kill pathogens. Use chlorine tablets if available.",
+        "Filter water through clean cloth before boiling or chemical treatment.",
+        "Avoid drinking water with visible contamination."
+      ]
+    },
+    {
+      "tag": "relief_fund_information",
+      "patterns": [
+        "How to apply for disaster relief fund?",
+        "Where to get compensation after flood?",
+        "Government relief for cyclone victims?",
+        "Disaster financial aid?",
+        "Compensation process for affected families?"
+      ],
+      "responses": [
+        "Contact the local collectorate or district disaster authority.",
+        "Submit ID proof, photographs, and damage assessment reports.",
+        "Relief is disbursed via direct bank transfer after verification."
+      ]
+    },
+    {
+      "tag": "disaster_volunteering",
+      "patterns": [
+        "How can I volunteer during a disaster?",
+        "Can I help flood victims?",
+        "Volunteer registration for emergencies?",
+        "Disaster relief volunteer work?",
+        "How to join disaster response team?"
+      ],
+      "responses": [
+        "Register with local NGOs or government disaster response teams.",
+        "Attend basic training before deployment.",
+        "Volunteers assist with food, shelter, medical, and coordination support."
+      ]
+    },
+    {
+      "tag": "emergency_medical_assistance",
+      "patterns": [
+        "Where to get medical help during a disaster?",
+        "Emergency clinics for disaster victims?",
+        "First aid help in cyclone?",
+        "Mobile medical units?",
+        "Health camps during floods?"
+      ],
+      "responses": [
+        "Mobile health camps and temporary clinics are often set up in shelters.",
+        "Call 108 or visit nearest PHCs. Volunteers often assist with first aid.",
+        "Keep basic medical supplies in your emergency kit."
+      ]
+    },
+    {
+      "tag": "missing_person_reporting",
+      "patterns": [
+        "How to report missing people after disaster?",
+        "Lost contact with family in flood?",
+        "Where to report a missing person?",
+        "How to find disaster victims?",
+        "Missing child in cyclone?"
+      ],
+      "responses": [
+        "Report to local police and disaster control room with details and photos.",
+        "Use missing persons registries on government portals.",
+        "Broadcast missing alerts via local radio or social media if safe."
+      ]
+    },
+    {
+      "tag": "disaster_education_awareness",
+      "patterns": [
+        "Why is disaster education important?",
+        "How to educate community on disasters?",
+        "What are school disaster drills?",
+        "How to teach kids about emergency response?",
+        "Awareness programs for natural disasters?"
+      ],
+      "responses": [
+        "Community education helps in reducing panic and saves lives.",
+        "Schools should conduct regular drills and awareness sessions.",
+        "Local NGOs and disaster management agencies often conduct workshops."
+      ]
+    },
+    {
+      "tag": "earthquake_safe_building",
+      "patterns": [
+        "How to make buildings earthquake-safe?",
+        "Seismic safety of houses?",
+        "Can my home survive an earthquake?",
+        "Building retrofitting for quakes?",
+        "What is earthquake resistant design?"
+      ],
+      "responses": [
+        "Use flexible materials and deep foundations in construction.",
+        "Reinforce walls and secure heavy objects inside the house.",
+        "Get structural assessment and retrofitting advice from engineers."
+      ]
+    },
+    {
+      "tag": "coastal_area_safety",
+      "patterns": [
+        "How to stay safe in coastal areas during disasters?",
+        "Are coastal towns more vulnerable?",
+        "Cyclone shelters in beach areas?",
+        "Can seawalls stop floods?",
+        "Precautions for beach towns?"
+      ],
+      "responses": [
+        "Evacuate early during storm surge warnings.",
+        "Know the route to your nearest cyclone shelter.",
+        "Avoid building too close to the shore. Maintain buffer zones."
+      ]
+    },
+    {
+      "tag": "post_flood_disease_prevention",
+      "patterns": [
+        "What diseases follow a flood?",
+        "How to prevent infections after flood?",
+        "Health risks after flooding?",
+        "Waterborne illness protection?",
+        "Mosquito control after flood?"
+      ],
+      "responses": [
+        "Boil water, use mosquito nets, and disinfect living areas.",
+        "Watch for symptoms like fever, diarrhea, and rashes.",
+        "Get vaccinated and maintain hygiene to avoid outbreaks."
+      ]
+    },
+    {
+      "tag": "fire_escape_plan",
+      "patterns": [
+        "What is a fire escape plan?",
+        "How to create an escape route at home?",
+        "Fire safety exit tips?",
+        "Emergency exit drills?",
+        "Home fire evacuation plan?"
+      ],
+      "responses": [
+        "Identify at least two exits from every room.",
+        "Practice escape drills with your family twice a year.",
+        "Keep exit paths free of clutter and install smoke alarms."
+      ]
+    },
+    {
+      "tag": "disaster_drone_use",
+      "patterns": [
+        "How are drones used in disasters?",
+        "Can drones deliver relief?",
+        "Drone surveillance during flood?",
+        "Benefits of drones in rescue?",
+        "Disaster mapping with drones?"
+      ],
+      "responses": [
+        "Drones are used for damage assessment and delivering aid to inaccessible areas.",
+        "They help locate survivors and map terrain during floods or landslides.",
+        "Authorities use drones to track movement and rescue logistics."
+      ]
+    },
+    {
+      "tag": "emergency_contact_storage",
+      "patterns": [
+        "Where to save emergency numbers?",
+        "How to organize emergency contacts?",
+        "ICE contact storage tips?",
+        "Best way to keep numbers for emergencies?",
+        "Should I write down emergency contacts?"
+      ],
+      "responses": [
+        "Save contacts under ICE (In Case of Emergency) in your phone.",
+        "Write them on paper and place in your emergency kit.",
+        "Use cloud storage or password managers for backup."
+      ]
+    },
+    {
+      "tag": "disaster_social_media_usage",
+      "patterns": [
+        "How can social media help during disasters?",
+        "Should I post about disasters online?",
+        "Social media for rescue?",
+        "Tagging location during floods?",
+        "How do I get updates via Twitter?"
+      ],
+      "responses": [
+        "Use hashtags and geotags for visibility of affected areas.",
+        "Follow government handles for verified alerts and instructions.",
+        "Avoid spreading rumors and always verify before sharing."
+      ]
+    },
+    {
+      "tag": "emergency_evacuate_disabled",
+      "patterns": [
+        "How to evacuate disabled people?",
+        "Emergency plans for wheelchair users?",
+        "Helping elderly in disaster?",
+        "Special needs evacuation plan?",
+        "Disability evacuation support?"
+      ],
+      "responses": [
+        "Assign a support person and keep their emergency kit accessible.",
+        "Ensure ramps, transport, and medication are part of the plan.",
+        "Inform emergency responders about their needs beforehand."
+      ]
+    },
+    {
+      "tag": "radio_alert_system",
+      "patterns": [
+        "How do radio alerts work?",
+        "Best radio for disaster updates?",
+        "Battery powered radio tips?",
+        "Is FM useful during disaster?",
+        "How to get alerts offline?"
+      ],
+      "responses": [
+        "Tune in to local AM/FM channels for updates during disasters.",
+        "Keep a battery-powered or crank radio in your emergency kit.",
+        "Radio is reliable when mobile networks are down."
+      ]
+    },
+    {
+      "tag": "disaster_communication_plan",
+      "patterns": [
+        "What is a family communication plan?",
+        "How to stay in touch during disaster?",
+        "Backup contact method in emergency?",
+        "Disaster message plan?",
+        "Who to call if network is down?"
+      ],
+      "responses": [
+        "Designate a contact outside your area for all family members to report to.",
+        "Use messaging apps that work with low data like WhatsApp.",
+        "Agree on a meeting point and carry physical address notes."
+      ]
+    },
+    {
+      "tag": "flood_safe_crop_practices",
+      "patterns": [
+        "Which crops survive floods?",
+        "Flood-resistant farming methods?",
+        "Safe crops in waterlogged areas?",
+        "Agriculture during floods?",
+        "Can rice grow in floods?"
+      ],
+      "responses": [
+        "Choose flood-tolerant crops like paddy, jute, and certain millets.",
+        "Build raised beds and drainage channels in fields.",
+        "Consult local agricultural officers for seasonal adjustments."
+      ]
+    },
+    {
+      "tag": "rescue_coordination_centers",
+      "patterns": [
+        "Where is the rescue coordination center?",
+        "Whom to contact for large scale rescue?",
+        "Central command for disaster rescue?",
+        "NDRF coordination cell?",
+        "How to reach rescue headquarters?"
+      ],
+      "responses": [
+        "Each district has a central disaster coordination room.",
+        "Call 112 or contact your District Collector’s office for rescue queries.",
+        "NDRF, SDRF, and Army coordinate from these control centers."
+      ]
+    },
+    {
+      "tag": "children_disaster_care",
+      "patterns": [
+        "How to care for children during disaster?",
+        "Child safety during flood?",
+        "Tips to calm kids in disaster?",
+        "Emergency kit for children?",
+        "Protecting infants in disaster?"
+      ],
+      "responses": [
+        "Keep children close and explain the situation calmly.",
+        "Pack child-specific items like diapers, milk, and comfort toys.",
+        "Ensure child identification cards are on them."
+      ]
+    },
+    {
+      "tag": "disaster_risk_mapping",
+      "patterns": [
+        "What is disaster risk mapping?",
+        "How to map hazard zones?",
+        "Why map risk areas?",
+        "Can maps prevent disasters?",
+        "Hazard zone identification?"
+      ],
+      "responses": [
+        "Risk mapping helps identify vulnerable areas before disaster strikes.",
+        "It informs planning and infrastructure development decisions.",
+        "GIS tools and satellite imagery are used for accurate mapping."
+      ]
+    }
+  ]
+}
